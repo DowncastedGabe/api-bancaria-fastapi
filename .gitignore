@@ -1,0 +1,22 @@
+# Ambientes Virtuais
+venv/
+env/
+.venv/
+
+# Arquivos de Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Banco de Dados SQLite (Não devemos subir o banco para o GitHub)
+*.db
+*.sqlite3
+
+# Arquivos de configuração de IDEs e SO
+.vscode/
+.idea/
+.DS_Store
+
+# Variáveis de ambiente
+.env
